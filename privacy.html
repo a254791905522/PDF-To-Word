@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — File Converter PDF To Word</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --ink: #141821;
+            --slate: #2d3340;
+            --muted: #6b7289;
+            --paper: #f4f1eb;
+            --cream: #ebe6dc;
+            --accent: #c41e3a;
+            --accent-line: rgba(196, 30, 58, 0.35);
+            --teal: #0d6e6e;
+            --radius: 14px;
+            --shadow: 0 18px 50px rgba(20, 24, 33, 0.08);
+        }
+
+        body {
+            font-family: 'Source Sans 3', system-ui, sans-serif;
+            background: var(--paper);
+            color: var(--slate);
+            line-height: 1.75;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background:
+                radial-gradient(ellipse 100% 70% at 0% 0%, rgba(13, 110, 110, 0.07) 0%, transparent 50%),
+                linear-gradient(180deg, var(--paper) 0%, #faf8f4 100%);
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 28px 20px 56px;
+        }
+
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 32px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--ink);
+        }
+
+        .top-bar a {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--teal);
+            text-decoration: none;
+        }
+
+        .top-bar a:hover {
+            text-decoration: underline;
+        }
+
+        .stamp {
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--muted);
+            border: 2px solid var(--slate);
+            padding: 6px 12px;
+            border-radius: 4px;
+        }
+
+        h1 {
+            font-family: 'Fraunces', Georgia, serif;
+            font-size: clamp(1.75rem, 4.5vw, 2.35rem);
+            color: var(--ink);
+            letter-spacing: -0.02em;
+            margin-bottom: 8px;
+        }
+
+        .meta {
+            font-size: 0.95rem;
+            color: var(--muted);
+            margin-bottom: 28px;
+        }
+
+        .meta strong {
+            color: var(--slate);
+            font-weight: 600;
+        }
+
+        .summary-card {
+            background: var(--ink);
+            color: var(--paper);
+            padding: 24px 26px;
+            border-radius: var(--radius);
+            margin-bottom: 36px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .summary-card::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 50%;
+            height: 80%;
+            background: radial-gradient(circle, rgba(13, 110, 110, 0.35) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .summary-card h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .summary-card p {
+            font-size: 1.02rem;
+            opacity: 0.92;
+            position: relative;
+        }
+
+        article {
+            margin-bottom: 32px;
+            padding-left: 20px;
+            border-left: 3px solid var(--cream);
+        }
+
+        article:focus-within {
+            border-left-color: var(--teal);
+        }
+
+        article h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.2rem;
+            color: var(--ink);
+            margin-bottom: 12px;
+            margin-left: -20px;
+            padding-left: 20px;
+            border-left: 3px solid var(--accent);
+        }
+
+        article p {
+            margin-bottom: 12px;
+            color: var(--slate);
+        }
+
+        article p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            margin: 12px 0 0 1.1rem;
+            color: var(--slate);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .notice {
+            background: #fff;
+            border: 1px solid rgba(45, 51, 64, 0.12);
+            border-radius: var(--radius);
+            padding: 20px 22px;
+            margin: 28px 0;
+            box-shadow: var(--shadow);
+        }
+
+        .notice h3 {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--teal);
+            margin-bottom: 8px;
+        }
+
+        .notice p {
+            color: var(--slate);
+            margin: 0;
+        }
+
+        .contact-panel {
+            margin-top: 40px;
+            padding: 28px;
+            background: linear-gradient(135deg, rgba(13, 110, 110, 0.1) 0%, var(--cream) 100%);
+            border-radius: var(--radius);
+            border: 1px solid rgba(45, 51, 64, 0.1);
+            text-align: center;
+        }
+
+        .contact-panel h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.2rem;
+            color: var(--ink);
+            margin-bottom: 10px;
+        }
+
+        .contact-panel p {
+            color: var(--muted);
+            font-size: 0.98rem;
+        }
+
+        .contact-panel a {
+            display: inline-block;
+            margin-top: 14px;
+            font-weight: 700;
+            color: var(--teal);
+            text-decoration: none;
+        }
+
+        .contact-panel a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(45, 51, 64, 0.12);
+            font-size: 0.88rem;
+            color: var(--muted);
+        }
+
+        footer a {
+            color: var(--teal);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        @media (max-width: 520px) {
+            article {
+                padding-left: 14px;
+            }
+
+            article h2 {
+                margin-left: -14px;
+                padding-left: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="backdrop" aria-hidden="true"></div>
+
+    <div class="container">
+        <div class="top-bar">
+            <a href="index.html">← Back to app overview</a>
+            <span class="stamp">Privacy</span>
+        </div>
+
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+            <strong>File Converter PDF To Word</strong><br>
+            Effective: March 31, 2026 · Developer: Said Lamaarague · © LOOWZ Studio
+        </p>
+
+        <div class="summary-card">
+            <h2>At a glance</h2>
+            <p>
+                This app is built for offline document conversion on your device. As stated on the App Store, the
+                developer does not collect data from this app for tracking or analytics. Your files are processed
+                locally unless you choose to share them using standard iOS sharing features.
+            </p>
+        </div>
+
+        <article>
+            <h2>1. Who we are</h2>
+            <p>
+                “File Converter PDF To Word” (the “App”) is published by Said Lamaarague under LOOWZ Studio.
+                This policy explains how the App handles information in plain language. For Apple’s summary of
+                app privacy labels, see the App Store listing for this product.
+            </p>
+        </article>
+
+        <article>
+            <h2>2. On-device processing</h2>
+            <p>
+                Converting between PDF and Word formats, maintaining a conversion history, and optional biometric
+                protection (Face ID / Touch ID) are designed to operate on your iPhone, iPad, or compatible Apple
+                hardware. We do not require you to upload documents to our servers to use core conversion features.
+            </p>
+        </article>
+
+        <article>
+            <h2>3. Data we do not collect</h2>
+            <p>
+                We do not operate an in-app account system for the purpose of harvesting personal data. We do not
+                sell your documents or use them to build advertising profiles. Consistent with the App Store privacy
+                disclosure for this App, the developer does not collect data from the App in the manner described
+                for many ad-supported titles.
+            </p>
+        </article>
+
+        <article>
+            <h2>4. Local storage</h2>
+            <p>
+                Conversion history, previews, and app preferences may be stored locally on your device using
+                standard iOS storage. Removing the App or using device settings to delete app data will remove
+                locally stored information associated with the App, subject to how iOS manages file containers.
+            </p>
+        </article>
+
+        <article>
+            <h2>5. When information might leave your device</h2>
+            <p>
+                If you use Share Sheet, AirDrop, Mail, or other system features to send a file elsewhere, that
+                action is governed by Apple and the app or service you select — not by a separate “upload to our
+                cloud” step inside this policy. We do not receive those files unless you contact us directly (for
+                example, by email) and attach them yourself.
+            </p>
+        </article>
+
+        <article>
+            <h2>6. Children</h2>
+            <p>
+                The App is rated 9+ on the App Store. We do not knowingly ask children for personal information
+                through the App. If you believe a minor has shared personal data with us in connection with support
+                or legal requests, contact us using the details below.
+            </p>
+        </article>
+
+        <article>
+            <h2>7. Changes to this policy</h2>
+            <p>
+                We may update this page to reflect product changes or legal requirements. The “Effective” date at
+                the top will change when we publish a revision. Continued use of the App after updates means you
+                accept the revised policy.
+            </p>
+        </article>
+
+        <div class="notice">
+            <h3>Apple App Store</h3>
+            <p>
+                Distribution, payments (if any), and some system-level diagnostics are handled by Apple under
+                Apple’s own privacy policy. Feature-specific labels on the store may vary by region or iOS version.
+            </p>
+        </div>
+
+        <div class="contact-panel">
+            <h2>Questions?</h2>
+            <p>
+                For privacy questions related to this App, refer to the developer privacy policy linked on the App
+                Store, or visit the studio website.
+            </p>
+            <a href="https://sites.google.com/view/pdf-to-word-docx-converter/home" target="_blank"
+                rel="noopener noreferrer">Developer privacy policy (Google Sites)</a><br>
+            <a href="https://loowz.com/" target="_blank" rel="noopener noreferrer" style="margin-top: 8px;">loowz.com</a>
+        </div>
+
+        <footer>
+            <p><a href="index.html">Home</a></p>
+            <p style="margin-top: 10px;">© File Converter PDF To Word by LOOWZ Studio</p>
+        </footer>
+    </div>
+</body>
+
+</html>
